@@ -1,0 +1,1 @@
+A simple table, made with the purpose of learning to use <table> in HTML, stylized by CSS
